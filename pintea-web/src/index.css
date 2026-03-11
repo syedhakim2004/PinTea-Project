@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-terracotta-500: #C84B31;
+  --color-terracotta-600: #A63A25;
+  --color-terracotta-700: #8A2E1D;
+  --font-sans: 'Outfit', sans-serif;
+  --background-image-glass-gradient: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+  --shadow-glow-terracotta: 0 0 20px rgba(200, 75, 49, 0.8);
+  --drop-shadow-glow: 0 0 15px rgba(200, 75, 49, 0.8);
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased bg-black text-white;
+    margin: 0;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Utilities for Glassmorphism */
+@layer utilities {
+  .glass-panel {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl shadow-xl hover:shadow-glow-terracotta transition-shadow duration-300;
+  }
+}
